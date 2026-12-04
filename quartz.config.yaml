@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: lokayata-hq.github.io
+  baseUrl: lokayata-hq.github.io/lokayata-hq
   ignorePatterns:
     - private
     - templates
